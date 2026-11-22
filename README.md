@@ -14,7 +14,7 @@ Welcome to my Data Science portfolio. This repository contains the projects I am
 
 | Course | Project | Tools | Folder |
 |---|---|---|---|
-| Data Visualization and Preparation | Rent burden and money left at the end of the month in Lisbon and in the main destinations of Portuguese emigration (group project) | R, ggplot2, sf, patchwork | [data-visualization-and-preparation](year-1/data-visualization-and-preparation) |
+| Data Visualization and Preparation | Rent burden and money left at the end of the month in Lisbon and in the main destinations of Portuguese emigration (group project) | R, ggplot2, sf, patchwork | [Data-Visualization-and-Preparation](year-1/Data-Visualization-and-Preparation) |
 | Fundamentals of Data Science and Engineering - Statistics | Human influence in rural wildfire ignitions in four Portuguese municipalities, before and after 2017 (group project) | Python, pandas, SciPy, statsmodels | [Statistics](year-1/Fundamentals-of-Data-Science-and-Engineering/Statistics) |
 | Fundamentals of Data Science and Engineering - Databases | Data model for a conference support system (core system, paper submission and review, proceedings and publication), from the UML class diagram to the relational model and its implementation with integrity constraints, triggers and queries (group project) | UML, PostgreSQL, SQL, PL/pgSQL | [Database](year-1/Fundamentals-of-Data-Science-and-Engineering/Database) |
 
@@ -24,7 +24,7 @@ Welcome to my Data Science portfolio. This repository contains the projects I am
 data-science-engineering-portfolio/
 ├── README.md
 └── year-1/
-    ├── data-visualization-and-preparation/
+    ├── Data-Visualization-and-Preparation/
     └── Fundamentals-of-Data-Science-and-Engineering/
         ├── Database/
         └── Statistics/
