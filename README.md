@@ -15,7 +15,7 @@ Welcome to my Data Science portfolio. This repository contains the projects I am
 | Course | Project | Tools | Folder |
 |---|---|---|---|
 | Data Visualization and Preparation | Rent burden and money left at the end of the month in Lisbon and in the main destinations of Portuguese emigration (group project) | R, ggplot2, sf, patchwork | [data-visualization-and-preparation](year-1/data-visualization-and-preparation) |
-| [Course name] | Human influence in rural wildfire ignitions in four Portuguese municipalities, before and after 2017 (group project) | Python, pandas, SciPy, statsmodels | [statistics-wildfire-ignitions](year-1/statistics-wildfire-ignitions) |
+| Fundamentos de Ciência e Engenharia dos Dados - Statistics | Human influence in rural wildfire ignitions in four Portuguese municipalities, before and after 2017 (group project) | Python, pandas, SciPy, statsmodels | [statistics-wildfire-ignitions](year-1/statistics-wildfire-ignitions) |
 
 ## Repository structure
 
