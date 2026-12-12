@@ -103,3 +103,4 @@ Phase, Sponsor type and Audit (Country is shared by the first two):
 - `docs/` bus matrix, data dictionary and model diagram
 - `report/` final report (`report/report.pdf`)
 - `dashboard/` Power BI dashboard
+- `presentation/` PowerPoint presentation
