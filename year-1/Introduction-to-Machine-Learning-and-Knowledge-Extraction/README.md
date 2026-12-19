@@ -39,7 +39,6 @@ All versions are compared with the original algorithm, static weighting and two 
 ├── notebook.ipynb           implementation, experiments and analysis
 ├── presentation/
 │   ├── iacec_presentation.pptx   slides (source)
-│   └── iacec_presentation.pdf    slides (submitted version)
 ├── environment.yml          conda environment
 ├── requirements.txt         required libraries (pip)
 ├── results/                 per-fold metrics (created when the notebook runs)
